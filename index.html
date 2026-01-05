@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Page</title>
+<style>
+h3, p, table, div {
+text-align: center;
+}
+table {
+margin: auto;
+border-collapse: collapse;
+width: 90%;
+}
+th, td {
+padding: 10px;
+text-align: left;
+}
+</style>
+</head>
+<body>
+<h3>Registration Application Form For Course - O Level</h3>
+<table border="1">
+<tr>
+<th colspan="3" style="color: white;" bgcolor="blue">1. Registration Form</th>
+</tr>
+<tr>
+<td>1.0</td>
+<td>Have you got online reference number for enrolment with NIELIT/Accreditation/Extension Center</td>
+ <td>
+  <input type="radio" name="ref" value="No"> No
+  <input type="radio" name="ref" value="Yes"> Yes
+ </td>
+</tr>
+<tr>
+ <td>1.1</td>
+ <td>Registration sought for</td>
+ <td>
+  <select>
+  <option>O LEVEL</option>
+  </select>
+ </td>
+</tr>
+<tr>
+ <td>1.2</td>
+ <td>Applied As</td>
+ <td>
+ <input type="radio" name="apply" value="Direct"> Direct Candidate
+ <input type="radio" name="apply" value="Institute"> Through Institute
+ </td>
+</tr>
+<tr>
+ <td>1.3</td>
+ <td>Exam Cycle</td>
+ <td>
+ <input type="text" placeholder="July, 2022" readonly>
+ </td>
+</tr>
+<tr>
+ <td>1.4</td>
+ <td>Registration Fee Will Be Paid By?</td>
+ <td>
+  <input type="text" placeholder="Candidate Direct to NIELIT" readonly>
+ </td>
+</tr>
+<tr>
+  <th colspan="3"  style="color: white;" bgcolor="blue">2. Applicant’s Personal Detail</th>
+</tr>
+<tr>
+ <td>2.1</td>
+ <td>Applicant's Full Name</td>
+ <td>
+ <select>
+ <option>--Select--</option>
+ <option value="mr." >Mr.</option>
+ <option value="ms.">Ms.</option>
+ <option value="others">Others</option>
+ </select><input type="text">
+ </td>
+</tr>
+<tr>
+ <td>2.2</td>
+ <td>Care Of</td>
+ <td>
+ <input type="radio" name="careof" value="Parent"> Parent
+ <input type="radio" name="careof" value="Guardian"> Guardian
+ </td>
+</tr>
+
+<tr>
+ <td>2.2.1</td>
+ <td>Father’s Name</td>
+ <td>
+  <select><option>Mr.</option></select>
+  <input type="text">
+ </td>
+</tr>
+
+<tr>
+ <td>2.2.2</td>
+ <td>Mother’s Name</td>
+ <td>
+ <select><option>Mrs.</option></select>
+ <input type="text">
+ </td>
+</tr>
+
+<tr>
+ <td>2.3</td>
+ <td>Gender</td>
+ <td>
+ <input type="radio" name="gender" value="male"> Male
+ <input type="radio" name="gender" value="female"> Female
+ <input type="radio" name="gender" value="other"> Other
+ </td>
+</tr>
+
+<tr>
+ <td>2.4</td>
+ <td>Date of Birth</td>
+ <td><input type="date" value="date"></td>
+</tr>
+
+<tr>
+ <td>2.5</td>
+ <td>Marital Status</td>
+ <td>
+ <select>
+ <option>--Select--</option>
+ <option value="single">Single</option>
+ <option value="married">Married</option>
+ <option value="Divorced">Divorced</option>
+ <option value="widowed">Widowed</option>
+ </select>
+</td>
+</tr>
+
+<tr>
+<td>2.6</td>
+<td>Category</td>
+<td>
+<select>
+<option>--Select--</option>
+<option value="general">General</option>
+<option value="obc">OBC</option>
+ <option value="sc">SC</option>
+ <option value="st">ST</option>
+ </select>
+</td>
+</tr>
+
+<tr>
+<td>2.7</td>
+<td>Handicapped</td>
+<td>
+<input type="radio" name="handicap" value="no"> No
+<input type="radio" name="handicap" value="yes"> Yes
+</td>
+</tr>
+
+<tr>
+<td>2.8</td>
+<td>Ex-Serviceman</td>
+<td>
+ <input type="radio" name="ex" value="no"> No
+ <input type="radio" name="ex" value="yes"> Yes
+</td>
+</tr>
+
+<tr>
+<td>2.9</td>
+<td>EWS</td>
+<td>
+ <input type="radio" name="ews" value="no"> No
+ <input type="radio" name="ews" value="yes"> Yes
+ </td>
+</tr>
+
+<tr>
+<td>2.10</td>
+<td>Religion</td>
+<td>
+ <select>
+  <option>--Select--</option>
+  <option value="hindu">Hindu</option>
+  <option value="muslim">Muslim</option>
+  <option value="christian">Christian</option>
+  <option value="jain">Jain </option>
+ </select>
+ </td>
+</tr>
+
+<tr>
+ <th colspan="3"  style="color: white;" bgcolor="blue">3. Contact Details</th>
+</tr>
+
+<tr>
+ <td>3.1</td>
+ <td>Mobile Number</td>
+ <td><input type="text"></td>
+</tr>
+
+<tr>
+ <td>3.2</td>
+ <td>Email ID</td>
+ <td><input type="email"></td>
+</tr>
+
+<tr>
+ <td>3.3</td>
+ <td>Address Line 1</td>
+ <td><input type="text"></td>
+</tr>
+
+<tr>
+ <td>3.4</td>
+ <td>Address Line 2</td>
+ <td><input type="text" ></td>
+</tr>
+
+<tr>
+ <td>3.5</td>
+ <td>City</td>
+ <td><input type="text"></td>
+</tr>
+
+<tr>
+ <td>3.6</td>
+ <td>State</td>
+ <td>
+  <select>
+  <option>--Select--</option> 
+  <option value="Bihar">Bihar</option>
+  <option value="Jharkhand">Jharkhand</option>
+  <option value="assam">Assam</option>
+  <option value="Chattisgarh">Chhattisgarh</option>
+  <option value="Maharastra">Maharashtra</option>
+  <option value="Himanchal Pradesh">Himanchal Pradesh</option>
+  <option value="Gujarat">Gujarat</option>
+  </select>
+ </td>
+</tr>
+
+<tr>
+ <td>3.7</td>
+ <td>Pin Code</td>
+ <td><input type="text"></td>
+</tr>
+
+<tr>
+ <th colspan="3"  style="color: white;" bgcolor="blue">4. Educational Qualification</th>
+</tr>
+
+<tr>
+ <td>4.1</td>
+ <td>Highest Qualification</td>
+ <td>
+  <select>
+  <option>--Select--</option>
+  <option value="10th">10th</option>
+  <option value="12th">12th</option>
+  <option value="graduate">Graduate</option>
+  <option value="post graduate">Post Graduate</option>
+  </select>
+ </td>
+</tr>
+
+<tr>
+ <td>4.2</td>
+ <td>Year of Passing</td>
+ <td><input type="text"></td>
+</tr>
+
+<tr>
+ <th colspan="3"  style="color: white;" bgcolor="blue">5. Identification Details</th>
+</tr>
+
+<tr>
+ <td>5.1</td>
+ <td>Aadhaar Card Number</td>
+ <td><input type="text"></td>
+</tr>
+
+<tr>
+ <td>5.2</td>
+ <td>Upload Photo</td>
+ <td><input type="file" accept="image/*"></td>
+</tr>
+
+<tr>
+ <th colspan="3" style="text-align:center;">
+  <button type="submit">Submit</button>
+  <button type="reset">Back</button>
+ </th>
+</tr>
+
+</table>
+
+</body>
+</html>
